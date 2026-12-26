@@ -1,6 +1,6 @@
 # AeroTric: unduhan installer
 
-AeroTric adalah aplikasi Windows untuk merancang pesawat listrik (fixed-wing UAV, multicopter,
+AeroTric adalah aplikasi Windows untuk merancang pesawat elektrik (fixed-wing UAV, multicopter,
 dan RC aircraft) dari design requirements (DR&O) sampai detail design: sizing, aerodinamika,
 propulsi motor + propeller atau EDF, stabilitas, struktur, model 3D STEP/STL, dan pola rakit DXF.
 
